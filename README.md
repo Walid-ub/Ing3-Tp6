@@ -1,1 +1,1 @@
-Pair : Lezami Walid & Trad Redouane 3ING
+Pair : Lezami Walid & Trad Redouane
